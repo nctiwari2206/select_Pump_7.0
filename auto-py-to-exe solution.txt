@@ -1,0 +1,8 @@
+Reinstall using 
+python -m pip install auto-py-to-exe 
+
+then run it using 
+
+python -m auto_py_to_exe
+
+This ensures that you are using the same python interpreter in both instances.
